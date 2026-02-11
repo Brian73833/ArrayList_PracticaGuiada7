@@ -2,8 +2,8 @@ import java.util.ArrayList;
 
 //Brian Porras 
 //Jonathan Ruiz
-//
-//
+//Diego Zamora
+//Rafael Porras
 
 public class PetManager {
 
