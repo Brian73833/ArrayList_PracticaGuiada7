@@ -40,20 +40,18 @@ public class PetManager {
         return petList;
     }
 
-    public boolean updatePets(Pet updatePet) {
+    public boolean updatePets(Pet updatePet, int position) {
         if (updatePet == null) {
             System.out.println("Pet null");
             return false;
         }
-
-        for (int i = 0; i < petList.size(); i++) {
-            if (updatePet.equals(petList.get(i))) {
-                petList.set(i, updatePet);
-                return true;
-            }
+        if (position < 0) {
+            System.out.println("Pet null");
+            return false;
         }
-        return false;
 
+        petList.set(position, updatePet);
+        return true;
     }
 
 }

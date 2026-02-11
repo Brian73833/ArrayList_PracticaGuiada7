@@ -13,7 +13,7 @@ public class Main {
         person.addPets(pet1);
         person.addPets(new Pet("Max", "Gato"));
         person.removePet(pet1);
-        person.updatePet(new Pet("Boby", "Perro"));
+        person.updatePet(new Pet("Boby", "Perro"), 0);
         ArrayList<Pet> listPets = person.getPets();
 
     }

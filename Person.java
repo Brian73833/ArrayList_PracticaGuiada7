@@ -39,8 +39,8 @@ public class Person {
         return petManager.removePet(pet);
     }
 
-    public boolean updatePet(Pet pet) {
-        return petManager.updatePets(pet);
+    public boolean updatePet(Pet pet, int position) {
+        return petManager.updatePets(pet, position);
     }
 
 }
