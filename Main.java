@@ -1,23 +1,20 @@
+
+import java.util.ArrayList;
+
 public class Main {
 
     public static void main(String[] args) {
 
-        /*
-         * int[] numbers = { 10, 20, 30, 40, 50 };
-         * 
-         * String[] fruits = new String[3];
-         * 
-         * System.out.println(numbers[2]);
-         * System.out.println(fruits[2]);
-         * 
-         * Person person = new Person("Brian", 19, 2);
-         * 
-         * System.out.println(person.getPets());
-         * 
-         * for (Pet pet : person.getPets()) {
-         * System.out.println(pet.getPetName());
-         * }
-         */
+        PetManager petManager = new PetManager();
+        Person person = new Person("Brian", 19);
+
+        Pet pet1 = new Pet("Toby", "Perro");
+
+        person.addPets(pet1);
+        person.addPets(new Pet("Max", "Gato"));
+        person.removePet(pet1);
+        person.updatePet(new Pet("Boby", "Perro"));
+        ArrayList<Pet> listPets = person.getPets();
 
     }
 }

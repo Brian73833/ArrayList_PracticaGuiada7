@@ -1,3 +1,5 @@
+import java.util.ArrayList;
+
 public class Person {
 
     private String name;
@@ -25,8 +27,20 @@ public class Person {
         this.age = age;
     }
 
-    public boolean addPet(Pet pet) {
+    public boolean addPets(Pet pet) {
         return petManager.addPets(pet);
+    }
+
+    public ArrayList<Pet> getPets() {
+        return petManager.getPets();
+    }
+
+    public boolean removePet(Pet pet) {
+        return petManager.removePet(pet);
+    }
+
+    public boolean updatePet(Pet pet) {
+        return petManager.updatePets(pet);
     }
 
 }
